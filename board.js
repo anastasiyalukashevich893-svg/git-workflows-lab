@@ -2,7 +2,7 @@
 
 const boardSettings = {
   boardTitle: "QA Borad",
-  severityFilter: false,
+  severityFilter: true,
   compactMode: false,
 };
 
