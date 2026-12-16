@@ -3,7 +3,7 @@
 const boardSettings = {
   boardTitle: "QA Borad",
   severityFilter: false,
-  compactMode: false,
+  compactMode: true,
 };
 
 const tasks = [
